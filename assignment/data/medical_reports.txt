@@ -1,0 +1,25 @@
+report_id,patient_id,doctor_id,date,diagnosis,treatment
+MR001,P001,D001,2025-09-05,Hypertension,Losartan 50mg daily
+MR002,P002,D002,2025-09-06,Flu,Rest + Paracetamol
+MR003,P004,D008,2025-09-07,Asthma,Salbutamol inhaler
+MR004,P003,D009,2025-09-08,Viral fever,Hydration + Paracetamol
+MR005,P005,D005,2025-09-09,Contact dermatitis,Topical steroid
+MR006,P006,D011,2025-09-10,Migraine,NSAIDs + rest
+MR007,P007,D014,2025-09-11,Meniscal strain,Physio + brace
+MR008,P008,D017,2025-09-12,URTI,Antihistamine
+MR009,P009,D006,2025-09-12,Eczema,Emollients + antihistamine
+MR010,P010,D015,2025-09-13,Rotator cuff tendinopathy,Physio
+MR011,P011,D003,2025-09-14,Tachycardia,Beta-blocker trial
+MR012,P012,D012,2025-09-15,Epilepsy follow-up,Adjust meds
+MR013,P013,D010,2025-09-15,Pharyngitis,Ibuprofen + lozenges
+MR014,P014,D007,2025-09-16,Acne vulgaris,Topical retinoid
+MR015,P015,D018,2025-09-17,Tension headache,Analgesics
+MR016,P016,D016,2025-09-18,LBP - muscular,Physio + NSAIDs
+MR017,P017,D013,2025-09-19,Peripheral neuropathy,B12 + follow-up
+MR018,P018,D019,2025-09-20,Seasonal flu,Rest + fluids
+MR019,P019,D004,2025-09-21,Angina evaluation,Statin + lifestyle
+MR020,P020,D020,2025-09-22,General check,Observation
+
+
+
+

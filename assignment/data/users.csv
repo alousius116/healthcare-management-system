@@ -1,0 +1,30 @@
+username,name,email,contact,role,password,enabled
+admin1,Admin One,admin1@hms.local,012-0000000,Admin,admin12345,true
+nurse1,Nurse Ana,nurse.ana@hms.local,012-2222222,Nurse,nurse123,true
+patient1,Mi,mi@hms.local,012-3333333,Patient,mi123,true
+
+dtan,Dr. Alice Tan,dtan@hms.local,012-3456001,Doctor,doc123,true
+kgoh,Dr. Kelvin Goh,kgoh@hms.local,012-3456002,Doctor,doc123,true
+rkumar,Dr. Rajesh Kumar,rkumar@hms.local,012-3456003,Doctor,doc123,true
+
+blee,Dr. Ben Lee,blee@hms.local,012-3456004,Doctor,doc123,true
+lwong,Dr. Lisa Wong,lwong@hms.local,012-3456005,Doctor,doc123,true
+naisyah,Dr. Nur Aisyah,naisyah@hms.local,012-3456006,Doctor,doc123,true
+
+dwong,Dr. Daniel Wong,dwong@hms.local,012-3456010,Doctor,doc123,true
+mying,Dr. Mei Ying,mying@hms.local,012-3456011,Doctor,doc123,true
+ahafiz,Dr. Ahmad Hafiz,ahafiz@hms.local,012-3456012,Doctor,doc123,true
+
+ekoh,Dr. Emily Koh,ekoh@hms.local,012-3456013,Doctor,doc123,true
+mtan,Dr. Marcus Tan,mtan@hms.local,012-3456014,Doctor,doc123,true
+asalleh,Dr. Ariff Salleh,asalleh@hms.local,012-3456015,Doctor,doc123,true
+
+fismail,Dr. Farhan Ismail,fismail@hms.local,012-3456016,Doctor,doc123,true
+rng,Dr. Rachel Ng,rng@hms.local,012-3456017,Doctor,doc123,true
+gswei,Dr. Goh Soon Wei,gswei@hms.local,012-3456018,Doctor,doc123,true
+
+clim,Dr. Cheryl Lim,clim@hms.local,012-3456007,Doctor,doc123,true
+dteo,Dr. Danny Teo,dteo@hms.local,012-3456008,Doctor,doc123,true
+shawa,Dr. Siti Hawa,shawa@hms.local,012-3456009,Doctor,doc123,true
+frahman,Dr. Farid Rahman,frahman@hms.local,012-3456019,Doctor,doc123,true
+azulkifli,Dr. Aina Zulkifli,azulkifli@hms.local,012-3456020,Doctor,doc123,true

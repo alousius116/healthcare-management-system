@@ -1,0 +1,21 @@
+record_id,patient_id,date,doctor,diagnosis,prescription
+R1001,P001,2025-09-07,Dr. Alice Tan,General check-up,Paracetamol 500mg bid
+R1002,P002,2025-09-06,Dr. Kelvin Goh,Post-PCI follow-up,Aspirin 75mg od
+R1003,P003,2025-09-07,Dr. Ben Lee,Contact dermatitis,Hydrocortisone cream bd
+R1004,P004,2025-09-08,Dr. Lisa Wong,Acne vulgaris,Topical clindamycin od
+R1005,P005,2025-09-07,Dr. Daniel Wong,Migraine,Sumatriptan prn
+R1006,P006,2025-09-07,Dr. Mei Ying,BPPV,Meclizine 25mg prn
+R1007,P007,2025-09-07,Dr. Emily Koh,Mechanical back pain,Ibuprofen 400mg tid pc
+R1008,P008,2025-09-10,Dr. Marcus Tan,Adhesive capsulitis,Physiotherapy + NSAIDs
+R1009,P009,2025-09-07,Dr. Farhan Ismail,Pyrexia of unknown origin,Paracetamol 1g q6h prn
+R1010,P010,2025-09-08,Dr. Goh Soon Wei,Wellness review,Vitamin D 1000IU od
+R1011,P011,2025-09-07,Dr. Danny Teo,Pediatric fever,Paracetamol syrup 15mg/kg q6h
+R1012,P012,2025-09-08,Dr. Siti Hawa,Allergic dermatitis,Loratadine 5mg od
+R1013,P013,2025-09-07,Dr. Aina Zulkifli,URTI,Saline nasal spray + rest
+R1014,P001,2025-09-07,Dr. Cheryl Lim,Throat irritation,Lozenges prn
+R1015,P006,2025-09-09,Dr. Ahmad Hafiz,Peripheral neuropathy eval,Vitamin B complex od
+R1016,P011,2025-09-07,Dr. Farid Rahman,Immunization review,None
+R1017,P003,2025-09-07,Dr. Nur Aisyah,Eczema flare,Emollient qid
+R1018,P004,2025-09-08,Dr. Rajesh Kumar,Chest discomfort review,Nitroglycerin prn
+
+

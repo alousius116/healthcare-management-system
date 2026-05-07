@@ -1,0 +1,42 @@
+record_id,patient_id,patient_name,doctor_id,doctor_name,date,diagnosis,prescription
+MR0001,P001,jooo,D061,Dr. Farhan Ismail,2025-09-05,Acute gastritis,Omeprazole 20mg daily
+MR0002,P001,jooo,D061,Dr. Farhan Ismail,2025-09-19,Follow-up improved,Continue Omeprazole 7 days
+MR0003,P002,Ali,D001,Dr. Alice Tan,2025-09-06,Chest discomfort (non-cardiac),Ibuprofen 200mg when needed
+MR0004,P002,Ali,D001,Dr. Alice Tan,2025-09-20,GERD suspected,Omeprazole 20mg every morning
+MR0005,P003,Alp,D002,Dr. Kelvin Goh,2025-09-07,Palpitations (benign),Cut caffeine; review in 2 weeks
+MR0006,P003,Alp,D003,Dr. Rajesh Kumar,2025-10-03,Hypertension (stage 1),Amlodipine 5mg nightly
+MR0007,P004,Ewr,D021,Dr. Ben Lee,2025-09-08,Allergic dermatitis,Hydrocortisone 1% cream bid
+MR0008,P004,Ewr,D022,Dr. Lisa Wong,2025-09-22,Eczema flare,Moisturizer qid; Cetirizine 10mg daily
+MR0009,P005,Alop,D001,Dr. Alice Tan,2025-10-01,Annual cardiac review – normal,None
+MR0010,P005,Alop,D022,Dr. Lisa Wong,2025-10-15,Contact dermatitis,Avoid irritant; topical emollient
+MR0011,P006,Pooi,D001,Dr. Alice Tan,2025-10-02,Seasonal allergy,Loratadine 10mg daily
+MR0012,P006,Pooi,D061,Dr. Farhan Ismail,2025-10-16,URTI (viral),Paracetamol 500mg q6h prn; fluids
+MR0013,P007,Ain,D072,Dr. Danny Teo,2025-09-08,Acute otitis media,Amoxicillin 250mg three times daily
+MR0014,P007,Ain,D071,Dr. Cheryl Lim,2025-09-22,Follow-up resolving,Finish antibiotics; review if fever
+MR0015,P008,John Tan,D041,Dr. Daniel Wong,2025-09-11,Tension-type headache,Naproxen 250mg bid prn
+MR0016,P008,John Tan,D042,Dr. Mei Ying,2025-09-25,Migraine without aura,Sumatriptan 50mg at onset
+MR0017,P009,Sarah Lim,D051,Dr. Emily Koh,2025-09-12,Ankle sprain (grade I),RICE; ankle brace 1 week
+MR0018,P009,Sarah Lim,D052,Dr. Marcus Tan,2025-09-26,Mechanical low back pain,Physio; Diclofenac gel tid
+MR0019,P010,Dev Kumar,D063,Dr. Goh Soon Wei,2025-09-13,Acute gastroenteritis,ORS; Loperamide prn
+MR0020,P010,Dev Kumar,D061,Dr. Farhan Ismail,2025-09-27,Follow-up stable,Resume normal diet
+MR0021,P011,Maya Lee,D023,Dr. Nur Aisyah,2025-09-14,Acne vulgaris,Adapalene gel nightly
+MR0022,P011,Maya Lee,D023,Dr. Nur Aisyah,2025-09-28,Acne – improved,Continue regimen; SPF daily
+MR0023,P012,Arif Rahman,D053,Dr. Ariff Salleh,2025-09-15,Knee osteoarthritis,Glucosamine; exercise program
+MR0024,P012,Arif Rahman,D051,Dr. Emily Koh,2025-09-29,Knee OA – flare,Topical NSAID; ice after activity
+MR0025,P013,Nora Aziz,D073,Dr. Siti Hawa,2025-09-16,Allergic rhinitis,Cetirizine 10mg nightly
+MR0026,P013,Nora Aziz,D071,Dr. Cheryl Lim,2025-09-30,URTI – mild,Symptomatic care only
+MR0027,P014,Hugo Chan,D042,Dr. Mei Ying,2025-09-17,Sciatica (right),Physio; Pregabalin 75mg nightly
+MR0028,P014,Hugo Chan,D043,Dr. Ahmad Hafiz,2025-10-01,Neuropathy workup – pending,Vitamin B complex daily
+MR0029,P015,Lena Wong,D062,Dr. Rachel Ng,2025-09-18,General check-up – normal,None
+MR0030,P015,Lena Wong,D062,Dr. Rachel Ng,2025-10-02,URTI (viral),Paracetamol 500mg q6h prn
+MR0101,P016,Mi,D071,Dr. Cheryl Lim,2025-10-18,Acute pharyngitis (sore throat),Lozenges prn; warm fluids; Paracetamol 500mg q6h prn
+MR0102,P016,Mi,D071,Dr. Cheryl Lim,2025-10-25,Follow-up – improving,Continue hydration; salt-water gargle bid
+MR0103,P016,Mi,D062,Dr. Rachel Ng,2025-11-01,URTI (viral) with cough,Dextromethorphan syrup prn; rest; fluids
+MR0104,P016,Mi,D022,Dr. Lisa Wong,2025-11-08,Allergic rhinitis,Cetirizine 10mg nightly for 7 days
+MR0105,P016,Mi,D001,Dr. Alice Tan,2025-11-15,Non-cardiac chest tightness (muscular),Ibuprofen 200mg tid pc ×3 days; heat pack
+MR0106,P016,Mi,D061,Dr. Farhan Ismail,2025-11-22,Functional dyspepsia,Omeprazole 20mg mane ×14 days; avoid late meals
+R1019,P014,Hugo Chan,D042,Dr. Mei Ying,2025-09-09,Sciatica (right),Ibuprofen 400mg tid prn
+R1020,P015,Lena Wong,D062,Dr. Rachel Ng,2025-09-10,General check-up – normal,None
+
+
+

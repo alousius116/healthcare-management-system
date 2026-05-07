@@ -1,0 +1,3 @@
+nur1,Nurse Kim,nurkim@example.com,0333333333,Nurse,secret
+nur2,Nurse Ali,nurali@example.com,0444444444,Nurse,secret
+

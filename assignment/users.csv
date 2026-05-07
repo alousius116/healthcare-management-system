@@ -1,0 +1,7 @@
+username,name,email,contact,role,password,enabled
+admin1,Admin One,admin1@hms.local,012-0000000,Admin,admin123,true
+doctor1,Dr. Kim,dr.kim@hms.local,012-1111111,Doctor,doc123,true
+nurse1,Nurse Ana,nurse.ana@hms.local,012-2222222,Nurse,nurse123,true
+patient1,Mi,mi@hms.local,012-3333333,Patient,mi123,true
+yumi0205,yumi,yumi@hotmail.com,0142332924,Patient,123456,true
+tan,tan,N/A,0142354252,Patient,123456,true

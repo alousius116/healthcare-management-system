@@ -1,0 +1,5 @@
+report_id,patient_id,doctor_id,date,notes
+REP001,P004,D071,2025-09-05,Examined for flu; rest & fluids advised.
+REP002,P005,D071,2025-09-05,Asthma review; continue inhaler; avoid triggers.
+REP003,P001,D001,2025-09-01,BP controlled; continue medication.
+

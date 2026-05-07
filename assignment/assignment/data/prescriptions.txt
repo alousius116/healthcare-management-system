@@ -1,0 +1,46 @@
+patientName,medicineName,dosage,status
+R0001,P004,Adam Lee,D071,Dr. Cheryl Lim,2025-09-05,Active,,Paracetamol 500mg,20,500mg twice daily,Oral,
+R0002,P004,Adam Lee,D071,Dr. Cheryl Lim,2025-09-05,Active,,Amoxicillin 250mg,21,500mg TID,Oral,
+R0003,P005,Nur Iman,D071,Dr. Cheryl Lim,2025-09-05,Active,,Salbutamol Inhaler,1,2 puffs PRN,Inhaled,
+R0004,P001,Mi,D001,Dr. Alice Tan,2025-09-01,Completed,,Ibuprofen 400mg,15,200mg TID,Oral,
+R0005,P006,Wei Jun,D004,Dr. Ben Lee,2025-09-06,Active,,Loratadine 10mg,10,10mg daily,Oral,
+
+RX1001,P001,,D001,Dr. Alice Tan,2025-09-07,Active,MED001,Paracetamol 500mg,12,1 tab q6h prn,Oral,For fever
+RX1002,P002,,D002,Dr. Kelvin Goh,2025-09-06,Active,MED010,Losartan 50 mg,30,1 tab od,Oral,BP control
+RX1003,P003,,D004,Dr. Ben Lee,2025-09-07,Active,MED012,Hydrocortisone 1 %,1,apply thin layer bd,Topical,Rash areas only
+RX1004,P004,,D005,Dr. Lisa Wong,2025-09-08,Active,MED013,Clindamycin 1 %,1,apply thin layer od,Topical,Acne
+RX1005,P005,,D010,Dr. Daniel Wong,2025-09-07,Active,MED014,Sumatriptan 50 mg,4,1 tab stat, repeat ≥2h,Oral,Migraine attack
+RX1006,P006,,D011,Dr. Mei Ying,2025-09-07,Active,MED015,Meclizine 25 mg,10,1 tab tid prn,Oral,Dizziness
+RX1007,P007,,D013,Dr. Emily Koh,2025-09-07,Active,MED002,Ibuprofen 400 mg,15,1 tab tid pc,Oral,Back pain
+RX1008,P008,,D015,Dr. Marcus Tan,2025-09-10,Active,MED002,Ibuprofen 400 mg,15,1 tab tid pc,Oral,Shoulder pain
+RX1009,P009,,D016,Dr. Farhan Ismail,2025-09-07,Active,MED001,Paracetamol 500 mg,12,1 tab q6h prn,Oral,Fever
+RX1010,P010,,D018,Dr. Goh Soon Wei,2025-09-08,Active,MED016,Vitamin D3 1000 IU,30,1 tab od,Oral,Wellness
+RX1011,P011,,D072,Dr. Danny Teo,2025-09-07,Active,MED001,Paracetamol 500 mg,12,15 mg/kg equiv,Oral,Pediatric fever
+RX1012,P012,,D073,Dr. Siti Hawa,2025-09-08,Active,MED005,Loratadine 10 mg,10,1 tab od,Oral,Allergies
+RX1013,P013,,D075,Dr. Aina Zulkifli,2025-09-07,Active,MED018,Saline Nasal Spray,1,2 sprays tid,Nasal,URTI relief
+R0001,P004,Adam Lee,D071,Dr. Cheryl Lim,2025-09-05,Active,,Paracetamol 500mg,20,500mg twice daily,Oral,
+R0002,P004,Adam Lee,D071,Dr. Cheryl Lim,2025-09-05,Active,,Amoxicillin 250mg,21,500mg TID,Oral,
+R0003,P005,Nur Iman,D071,Dr. Cheryl Lim,2025-09-05,Active,,Salbutamol Inhaler,1,2 puffs PRN,Inhaled,
+R0004,P001,Mi,D001,Dr. Alice Tan,2025-09-01,Completed,,Ibuprofen 400mg,15,200mg TID,Oral,
+R0005,P006,Wei Jun,D004,Dr. Ben Lee,2025-09-06,Active,,Loratadine 10mg,10,10mg daily,Oral,
+
+RX1001,P001,,D001,Dr. Alice Tan,2025-09-07,Active,MED001,Paracetamol 500mg,12,1 tab q6h prn,Oral,For fever
+RX1002,P002,,D002,Dr. Kelvin Goh,2025-09-06,Active,MED010,Losartan 50 mg,30,1 tab od,Oral,BP control
+RX1003,P003,,D004,Dr. Ben Lee,2025-09-07,Active,MED012,Hydrocortisone 1 %,1,apply thin layer bd,Topical,Rash areas only
+RX1004,P004,,D005,Dr. Lisa Wong,2025-09-08,Active,MED013,Clindamycin 1 %,1,apply thin layer od,Topical,Acne
+RX1005,P005,,D010,Dr. Daniel Wong,2025-09-07,Active,MED014,Sumatriptan 50 mg,4,1 tab stat, repeat ≥2h,Oral,Migraine attack
+RX1006,P006,,D011,Dr. Mei Ying,2025-09-07,Active,MED015,Meclizine 25 mg,10,1 tab tid prn,Oral,Dizziness
+RX1007,P007,,D013,Dr. Emily Koh,2025-09-07,Active,MED002,Ibuprofen 400 mg,15,1 tab tid pc,Oral,Back pain
+RX1008,P008,,D015,Dr. Marcus Tan,2025-09-10,Active,MED002,Ibuprofen 400 mg,15,1 tab tid pc,Oral,Shoulder pain
+RX1009,P009,,D016,Dr. Farhan Ismail,2025-09-07,Active,MED001,Paracetamol 500 mg,12,1 tab q6h prn,Oral,Fever
+RX1010,P010,,D018,Dr. Goh Soon Wei,2025-09-08,Active,MED016,Vitamin D3 1000 IU,30,1 tab od,Oral,Wellness
+RX1011,P011,,D072,Dr. Danny Teo,2025-09-07,Active,MED001,Paracetamol 500 mg,12,15 mg/kg equiv,Oral,Pediatric fever
+RX1012,P012,,D073,Dr. Siti Hawa,2025-09-08,Active,MED005,Loratadine 10 mg,10,1 tab od,Oral,Allergies
+RX1013,P013,,D075,Dr. Aina Zulkifli,2025-09-07,Active,MED018,Saline Nasal Spray,1,2 sprays tid,Nasal,URTI relief
+RX1014,P014,,D011,Dr. Mei Ying,2025-09-09,Active,MED002,Ibuprofen 400 mg,10,1 tab tid pc,Oral,Sciatica pain
+RX1015,P015,,D017,Dr. Rachel Ng,2025-09-10,Active,MED001,Paracetamol 500 mg,10,1 tab q6h prn,Oral,General check-up – symptomatic relief
+
+
+
+
+PR001,D001,P001,Mi,Amoxicillin 250mg (90 left),10ml,Active,2025-09-08

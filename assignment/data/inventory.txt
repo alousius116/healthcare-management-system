@@ -1,0 +1,23 @@
+id,name,category,quantity,expiry,price
+MED001,Paracetamol 500mg,Tablet,200,2026-12-31,0.50
+MED002,Amoxicillin 250mg,Capsule,120,2026-06-30,1.20
+CONS001,Surgical Mask,Consumable,1000,2027-12-31,0.20
+EQP001,Blood Pressure Monitor,Equipment,6,2029-01-01,180.00
+MED003,Ibuprofen 200mg,Tablet,150,2026-11-30,0.80
+MED004,Cough Syrup 100ml,Liquid,75,2025-12-31,5.50
+CONS002,Hand Sanitizer 500ml,Consumable,300,2027-01-01,4.20
+EQP002,Thermometer Digital,Equipment,25,2030-05-01,15.00
+MED005,Vitamin C 1000mg,Tablet,500,2027-03-15,0.35
+MED006,Antihistamine 10mg,Tablet,90,2026-07-15,1.00
+MED007,Omeprazole 20mg,Capsule,180,2027-09-30,0.90
+MED008,Metformin 500mg,Tablet,220,2028-04-30,0.40
+MED009,Atorvastatin 20mg,Tablet,130,2027-12-31,1.50
+MED010,Losartan 50mg,Tablet,160,2028-02-28,1.10
+CONS003,Gauze Pads,Consumable,800,2028-06-30,0.10
+CONS004,Disposable Gloves M,Consumable,1500,2029-01-31,0.12
+EQP003,Pulse Oximeter,Equipment,12,2030-08-01,45.00
+EQP004,Nebulizer,Equipment,10,2030-03-01,120.00
+MED011,Loratadine 10mg,Tablet,140,2027-10-31,0.70
+MED012,Salbutamol Inhaler,Liquid,60,2026-09-30,12.00
+
+

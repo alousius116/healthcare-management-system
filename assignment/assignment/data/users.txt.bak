@@ -1,0 +1,8 @@
+username,name,email,contact,role,password,enabled
+admin1,Admin One,admin1@hms.local,012-0000000,Admin,admin12345,true
+nurse1,Nurse Ana,nurse.ana@hms.local,012-2222222,Nurse,nurse123,true
+patient1,Mi,mi@hms.local,012-3333333,Patient,mi123,true
+dtan,Dr. Alice Tan,dtan@hms.local,012-3456001,Doctor,doc123,true
+kgoh,Dr. Kelvin Goh,kgoh@hms.local,012-3456002,Doctor,doc123,true
+rkumar,Dr. Rajesh Kumar,rkumar@hms.local,012-3456003,Doctor,doc123,true
+mae,mae,mae@gmail.com,0123456789,Patient,123456,true

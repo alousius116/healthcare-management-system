@@ -1,0 +1,4 @@
+patient_id,full_name,contact,email,gender,disease,assigned_doctor_id,medical_history,address
+P001,Alice Tan,0123456789,alice@gmail.com,Female,Flu,D001,Allergic to penicillin,
+P002,John Lim,0112222333,john@yahoo.com,Male,Asthma,D001,Asthma since childhood,
+P003,Mei Ling,0198888777,mei@hotmail.com,Female,Diabetes,D002,Type 2 diabetes,

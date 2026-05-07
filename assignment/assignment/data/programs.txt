@@ -1,0 +1,6 @@
+id,name,date,location,slots_left
+P001,Diabetes Checkup,2025-08-10,Clinic A,25
+P002,Heart Screening,2025-08-15,Wellness Hall,18
+P003,Cancer Awareness Talk,2025-08-20,Auditorium,100
+P004,Vaccination Drive,2025-08-25,Main Lobby,39
+P005,HP03,2025-10-09,BUKIT JALIL,100

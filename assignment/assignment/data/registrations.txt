@@ -1,0 +1,4 @@
+name,programId,email,phone
+Mi,HP01,mi@hms.local,012-3333333
+Zara,HP02,zara@hms.local,012-4444444
+mae,P004,mae@gmail.com,0123456789

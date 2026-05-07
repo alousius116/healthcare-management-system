@@ -1,0 +1,6 @@
+admin_id,full_name,email,phone
+A001,Admin One,admin1@hms.local,012-9000001
+A002,Admin Two,admin2@hms.local,012-9000002
+A003,Admin Three,admin3@hms.local,012-9000003
+
+

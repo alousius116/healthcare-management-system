@@ -1,0 +1,23 @@
+id,username,name,email,contact,department
+D001,alice.t,Dr. Alice Tan,alice@hosp.local,0123456789,Cardiology
+D002,kelvin.g,Dr. Kelvin Goh,kelvin@hosp.local,0123456790,Cardiology
+D003,rajesh.k,Dr. Rajesh Kumar,rajesh@hosp.local,0123456791,Cardiology
+D004,ben.lee,Dr. Ben Lee,ben@hosp.local,0123456792,Dermatology
+D005,lisa.w,Dr. Lisa Wong,lisa@hosp.local,0123456793,Dermatology
+D006,nur.a,Dr. Nur Aisyah,nur@hosp.local,0123456794,Dermatology
+D010,daniel.w,Dr. Daniel Wong,daniel@hosp.local,0123456795,Neurology
+D011,mei.y,Dr. Mei Ying,mei@hosp.local,0123456796,Neurology
+D012,ahmad.h,Dr. Ahmad Hafiz,ahmad@hosp.local,0123456797,Neurology
+D013,emily.k,Dr. Emily Koh,emily@hosp.local,0123456798,Orthopedics
+D014,marcus.t,Dr. Marcus Tan,marcus@hosp.local,0123456799,Orthopedics
+D015,ariff.s,Dr. Ariff Salleh,ariff@hosp.local,0123456700,Orthopedics
+D016,farhan.i,Dr. Farhan Ismail,farhan@hosp.local,0123456701,General Medicine
+D017,rachel.n,Dr. Rachel Ng,rachel@hosp.local,0123456702,General Medicine
+D018,goh.sw,Dr. Goh Soon Wei,goh@hosp.local,0123456703,General Medicine
+D071,cheryl.lim,Dr. Cheryl Lim,cheryl.lim@hosp.local,012-3456781,Pediatrics
+D072,danny.teo,Dr. Danny Teo,danny.teo@hosp.local,012-3456782,Pediatrics
+D073,siti.hawa,Dr. Siti Hawa,siti.hawa@hosp.local,012-3456783,Pediatrics
+D074,farid.rahman,Dr. Farid Rahman,farid.rahman@hosp.local,012-3456784,Pediatrics
+D075,aina.zulkifli,Dr. Aina Zulkifli,aina.zulkifli@hosp.local,012-3456785,Pediatrics
+
+

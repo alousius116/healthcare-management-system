@@ -1,0 +1,4 @@
+requestId,itemId,itemName,quantity,requestedBy,status
+RR001,MED002,Amoxicillin 250mg,50,nurse1,PENDING
+RR002,CONS001,Surgical Mask,500,nurse1,APPROVED
+

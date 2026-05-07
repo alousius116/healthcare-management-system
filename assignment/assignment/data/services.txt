@@ -1,0 +1,4 @@
+service_id,name,price,description
+SV001,General Consultation,50.00,Standard outpatient consult
+SV002,Blood Test (Basic),30.00,Basic hematology panel
+SV003,X-Ray Chest,80.00,PA view chest imaging

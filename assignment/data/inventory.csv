@@ -1,0 +1,5 @@
+id,name,category,quantity,expiry,price
+MED001,Paracetamol 500mg,Tablet,180,2026-12-31,0.5
+MED002,Amoxicillin 250mg,Capsule,90,2026-06-30,1.2
+CONS001,Surgical Mask,Consumable,990,2027-12-31,0.2
+EQP001,Blood Pressure Monitor,Equipment,6,2029-01-01,180.0

@@ -1,0 +1,42 @@
+username,name,email,contact,role,password,enabled
+# ==== ADMINS ====
+admin1,Admin One,admin1@hms.local,012-9000001,Admin,admin123,true
+admin2,Admin Two,admin2@hms.local,012-9000002,Admin,admin234,true
+
+# ==== NURSES ====
+nurse1,Amy Koh,amy.koh@hms.local,012-8800001,Nurse,nurse123,true
+nurse2,Ben Tan,ben.tan@hms.local,012-8800002,Nurse,nurse123,true
+
+# ==== DOCTORS ====
+dtan,Dr. Alice Tan,alice.tan@hms.local,012-1111001,Doctor,doc123,true
+kgoh,Dr. Kelvin Goh,kelvin.goh@hms.local,012-1111002,Doctor,doc123,true
+rkumar,Dr. Rajesh Kumar,rajesh.kumar@hms.local,012-1111003,Doctor,doc123,true
+blee,Dr. Ben Lee,ben.lee@hms.local,012-2222001,Doctor,doc123,true
+lwong,Dr. Lisa Wong,lisa.wong@hms.local,012-2222002,Doctor,doc123,true
+naisyah,Dr. Nur Aisyah,nur.aisyah@hms.local,012-2222003,Doctor,doc123,true
+clim,Dr. Cheryl Lim,cheryl.lim@hms.local,012-3333001,Doctor,doc123,true
+dteo,Dr. Danny Teo,danny.teo@hms.local,012-3333002,Doctor,doc123,true
+shawa,Dr. Siti Hawa,siti.hawa@hms.local,012-3333003,Doctor,doc123,true
+frahman,Dr. Farid Rahman,farid.rahman@hms.local,012-3333004,Doctor,doc123,true
+azulkifli,Dr. Aina Zulkifli,aina.zulkifli@hms.local,012-3333005,Doctor,doc123,true
+dwong,Dr. Daniel Wong,daniel.wong@hms.local,012-4444001,Doctor,doc123,true
+mying,Dr. Mei Ying,mei.ying@hms.local,012-4444002,Doctor,doc123,true
+ahafiz,Dr. Ahmad Hafiz,ahmad.hafiz@hms.local,012-4444003,Doctor,doc123,true
+ekoh,Dr. Emily Koh,emily.koh@hms.local,012-5555001,Doctor,doc123,true
+mtan,Dr. Marcus Tan,marcus.tan@hms.local,012-5555002,Doctor,doc123,true
+asalleh,Dr. Ariff Salleh,ariff.salleh@hms.local,012-5555003,Doctor,doc123,true
+fismail,Dr. Farhan Ismail,farhan.ismail@hms.local,012-6666001,Doctor,doc123,true
+rng,Dr. Rachel Ng,rachel.ng@hms.local,012-6666002,Doctor,doc123,true
+gswei,Dr. Goh Soon Wei,goh.sw@hms.local,012-6666003,Doctor,doc123,true
+
+# ==== PATIENTS ====
+patient1,Mi Tan,mi@hms.local,012-3333001,Patient,patient123,true
+patient2,Ali Ahmad,ali@gmail.com,012-3333002,Patient,patient123,true
+patient3,Siti Nur,siti@mail.com,012-3333003,Patient,patient123,true
+patient4,Adam Lee,adam.lee@mail.com,012-3333004,Patient,patient123,true
+patient5,Nur Iman,nur.iman@mail.com,012-3333005,Patient,patient123,true
+patient6,Lim Wei Jie,lim.wj@mail.com,012-3333006,Patient,patient123,true
+patient7,Khoo Pei Jie,khoo.pj@mail.com,012-3333007,Patient,patient123,true
+patient8,Chen Li Ming,chen.lm@mail.com,012-3333008,Patient,patient123,true
+patient9,Amira Zahra,amira.z@mail.com,012-3333009,Patient,patient123,true
+patient10,Jonathan Ong,jon.ong@mail.com,012-3333010,Patient,patient123,true

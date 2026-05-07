@@ -1,0 +1,6 @@
+requestId,itemId,itemName,quantity,requestedBy,status
+REQ0001,MED001,Paracetamol 500mg,300,PharmacyUser,Rejected
+REQ0002,CONS001,Surgical Mask,500,Storekeeper,Approved
+REQ0003,EQP001,Blood Pressure Monitor,10,Nurse A,Rejected
+REQ0004,INV003,Gauze roll,50,Nurse B,Approved
+REQ0005,MED002,Amoxicillin 250mg,200,PharmacyUser,Approved

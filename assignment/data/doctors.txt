@@ -1,0 +1,24 @@
+doctor_id,full_name,specialization,email,phone,username
+D001,Dr. Alice Tan,Cardiology,alice.tan@hms.local,012-1111001,dtan
+D002,Dr. Kelvin Goh,Cardiology,kelvin.goh@hms.local,012-1111002,kgoh
+D003,Dr. Rajesh Kumar,Cardiology,rajesh.kumar@hms.local,012-1111003,rkumar
+D004,Dr. Ben Lee,Dermatology,ben.lee@hms.local,012-2222001,blee
+D005,Dr. Lisa Wong,Dermatology,lisa.wong@hms.local,012-2222002,lwong
+D006,Dr. Nur Aisyah,Dermatology,nur.aisyah@hms.local,012-2222003,naisyah
+D007,Dr. Cheryl Lim,Pediatrics,cheryl.lim@hms.local,012-3333001,clim
+D008,Dr. Danny Teo,Pediatrics,danny.teo@hms.local,012-3333002,dteo
+D009,Dr. Siti Hawa,Pediatrics,siti.hawa@hms.local,012-3333003,shawa
+D010,Dr. Farid Rahman,Pediatrics,farid.rahman@hms.local,012-3333004,frahman
+D011,Dr. Aina Zulkifli,Pediatrics,aina.zulkifli@hms.local,012-3333005,azulkifli
+D012,Dr. Daniel Wong,Neurology,daniel.wong@hms.local,012-4444001,dwong
+D013,Dr. Mei Ying,Neurology,mei.ying@hms.local,012-4444002,mying
+D014,Dr. Ahmad Hafiz,Neurology,ahmad.hafiz@hms.local,012-4444003,ahafiz
+D015,Dr. Emily Koh,Orthopedics,emily.koh@hms.local,012-5555001,ekoh
+D016,Dr. Marcus Tan,Orthopedics,marcus.tan@hms.local,012-5555002,mtan
+D017,Dr. Ariff Salleh,Orthopedics,ariff.salleh@hms.local,012-5555003,asalleh
+D018,Dr. Farhan Ismail,General Medicine,farhan.ismail@hms.local,012-6666001,fismail
+D019,Dr. Rachel Ng,General Medicine,rachel.ng@hms.local,012-6666002,rng
+D020,Dr. Goh Soon Wei,General Medicine,goh.sw@hms.local,012-6666003,gswei
+
+
+

@@ -1,0 +1,21 @@
+medication_id,medication_name,strength,form,route,default_dosage
+MED001,Paracetamol,500 mg,Tablet,Oral,1 tab q6h prn
+MED002,Ibuprofen,400 mg,Tablet,Oral,1 tab tid pc
+MED003,Amoxicillin,500 mg,Capsule,Oral,1 cap tid x5d
+MED004,Azithromycin,500 mg,Tablet,Oral,1 tab od x3d
+MED005,Loratadine,10 mg,Tablet,Oral,1 tab od
+MED006,Cetirizine,10 mg,Tablet,Oral,1 tab od
+MED007,Omeprazole,20 mg,Capsule,Oral,1 cap od ac
+MED008,Metformin,500 mg,Tablet,Oral,1 tab bid
+MED009,Amlodipine,5 mg,Tablet,Oral,1 tab od
+MED010,Losartan,50 mg,Tablet,Oral,1 tab od
+MED011,Salbutamol,100 mcg/puff,Inhaler,Inhaled,2 puffs q4-6h prn
+MED012,Hydrocortisone,1 %,Cream,Topical,apply thin layer bd
+MED013,Clindamycin,1 %,Gel,Topical,apply thin layer od
+MED014,Sumatriptan,50 mg,Tablet,Oral,1 tab stat; repeat ≥2h if needed
+MED015,Meclizine,25 mg,Tablet,Oral,1 tab tid prn
+MED016,Vitamin D3,1000 IU,Tablet,Oral,1 tab od
+MED017,B-Complex,–,Tablet,Oral,1 tab od
+MED018,Saline Nasal Spray,0.65 %,Spray,Nasal,2 sprays each nostril tid
+
+

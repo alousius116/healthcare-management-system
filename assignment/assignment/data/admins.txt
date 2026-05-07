@@ -1,0 +1,3 @@
+admin,Super Admin,admin@example.com,0123456789,Admin,secret
+admin2,Backup Admin,admin2@example.com,0198765432,Admin,secret
+

@@ -1,0 +1,20 @@
+id,name,contact,email,gender,disease,doctor_id,notes
+P001,Mi,012-3333333,mi@hms.local,Female,–,D001,
+P002,Ali,012-3333002,ali@hms.local,Male,–,D001,
+P003,Alp,012-3333003,alp@hms.local,Male,–,D002,
+P004,Adam Lee,012-3333004,adam.lee@hms.local,Male,–,D071,
+P005,Nur Iman,012-3333005,nur.iman@hms.local,Female,–,D010,
+P006,Wei Jun,012-3333006,wei.jun@hms.local,Male,–,D011,
+P007,Sarah Lim,012-3333007,sarah.lim@hms.local,Female,–,D013,
+P008,John Tan,012-3333008,john.tan@hms.local,Male,–,D015,
+P009,Dev Kumar,012-3333009,dev.kumar@hms.local,Male,–,D016,
+P010,Maya Lee,012-3333010,maya.lee@hms.local,Female,–,D018,
+P011,Arif Rahman,012-3333011,arif.rahman@hms.local,Male,–,D072,
+P012,Nora Aziz,012-3333012,nora.aziz@hms.local,Female,–,D073,
+P013,Hugo Chan,012-3333013,hugo.chan@hms.local,Male,–,D075,
+P014,Lena Wong,012-3333014,lena.wong@hms.local,Female,–,D062,
+P015,Pooi,012-3333015,pooi@hms.local,Female,–,D061,
+
+
+
+
